@@ -1,0 +1,395 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Rajdhani', sans-serif;
+  background: #0d1b2a;
+  color: #e0eef5;
+}
+
+/* HEADER */
+.header {
+  background: #112233;
+  border-bottom: 2px solid #00e5ff;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: #e0eef5;
+}
+
+.logo span {
+  color: #00c4ff;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+}
+
+.nav a {
+  font-family: 'Audiowide', sans-serif;
+  font-size: 11px;
+  color: #a0c4d8;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.nav a:hover {
+  color: #00c4ff;
+}
+
+/* LAYOUT */
+.layout {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  min-height: calc(100vh - 100px);
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: #112233;
+  border-right: 1px solid #1e3a50;
+  padding: 24px 16px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background: #111;
+  border: 2px solid #00e5ff;
+  border-radius: 4px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Share Tech Mono', monospace;
+  color: #00e5ff;
+  font-size: 24px;
+  overflow: hidden;
+}
+
+.name {
+  text-align: center;
+  font-family: 'Audiowide', sans-serif;
+  font-size: 15px;
+  color: #e0eef5;
+  letter-spacing: 2px;
+}
+
+.tag {
+  text-align: center;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 11px;
+  color: #4a8fa8;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #1e3a50;
+  margin: 14px 0;
+}
+
+.section-label {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #4a8fa8;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.link {
+  display: block;
+  font-family: 'Audiowide', sans-serif;
+  font-size: 11px;
+  color: #a0c4d8;
+  text-decoration: none;
+  padding: 5px 0 5px 8px;
+  border-left: 2px solid transparent;
+  margin-bottom: 2px;
+}
+
+.link:hover {
+  color: #00c4ff;
+  border-left: 2px solid #1e3a50;
+}
+
+.link.active {
+  color: #00e5ff;
+  border-left: 2px solid #00e5ff;
+}
+
+/* MAIN */
+.main {
+  padding: 24px;
+}
+
+.section-title {
+  font-family: 'Audiowide', sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #aaa;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #1e3a50;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.card {
+  background: #112233;
+  border: 0.5px solid #1e3a50;
+  border-top: 2px solid #00e5ff;
+  border-radius: 4px;
+  padding: 12px;
+}
+
+.card-img {
+  background: #111;
+  height: 70px;
+  border-radius: 2px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00e5ff;
+  font-size: 24px;
+  overflow: hidden;
+}
+
+.card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e0eef5;
+  margin-bottom: 4px;
+}
+
+.card-sub {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 11px;
+  color: #888;
+}
+
+/* FOOTER */
+.footer {
+  background: #1e3048;
+  border-top: 1px solid #1e3a50;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 11px;
+  color: #aaa;
+}
+
+.accent {
+  color: #00c4ff;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.photo-card {
+  background: #1e3048;
+  border: 0.5px solid #1e3a50;
+  border-top: 2px solid #00e5ff;
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.photo-img {
+  background: #111;
+  height: 200px;
+  border-radius: 2px;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.photo-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.music-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+/* RESPONSIVIDADE */
+
+/* Tablets (até 900px) */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Celulares (até 640px) */
+@media (max-width: 640px) {
+  /* Layout: sidebar vai pro topo, vira uma faixa horizontal */
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid #1e3a50;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .avatar {
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .divider {
+    width: 100%;
+  }
+
+  .section-label {
+    display: none;
+  }
+
+  /* Links do sidebar ficam em linha */
+  .sidebar > .link,
+  .sidebar .link {
+    display: inline-block;
+    margin: 0 6px;
+    padding: 4px 8px;
+    border-left: none;
+    border-bottom: 2px solid transparent;
+  }
+
+  .sidebar .link:hover {
+    border-left: none;
+    border-bottom: 2px solid #1e3a50;
+  }
+
+  .sidebar .link.active {
+    border-left: none;
+    border-bottom: 2px solid #00e5ff;
+  }
+
+  /* Wrapper dos links em linha */
+  .sidebar > a {
+    display: inline-block;
+  }
+
+  /* Grupo de links horizontal */
+  .sidebar-links {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Header: logo menor */
+  .header {
+    padding: 10px 16px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .nav {
+    gap: 14px;
+  }
+
+  /* Main: padding menor */
+  .main {
+    padding: 16px;
+  }
+
+  /* Cards de filmes: 2 colunas no celular */
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+
+  .card-img {
+    height: 90px;
+  }
+
+  .card-title {
+    font-size: 12px;
+  }
+
+  /* Fotos: 2 colunas */
+  .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .photo-img {
+    height: 140px;
+  }
+
+  /* Footer: coluna */
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-align: center;
+    padding: 10px 16px;
+  }
+}
+
+/* Celulares muito pequenos (até 380px) */
+@media (max-width: 380px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav a {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+}
